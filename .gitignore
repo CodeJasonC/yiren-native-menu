@@ -1,0 +1,14 @@
+/build/
+/out/
+/.vs/
+/.idea/
+*.dll
+*.pdb
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.log
+*.dmp
+imgui.ini
